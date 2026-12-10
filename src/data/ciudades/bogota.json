@@ -10,7 +10,7 @@
   "autoridad_web": "https://www.movilidadbogota.gov.co",
   "autoridad_twitter": "MovilidadBogota",
   "decreto_actual": "Decreto Distrital 652 de 2025, artículos 226 a 237 (compila el Decreto 003 de 2023)",
-  "fecha_ultima_actualizacion": "2026-11-16",
+  "fecha_ultima_actualizacion": "2026-12-10",
   "vigencia_desde": "2023-01-17",
   "notas_generales": [
     "La restricción opera por FECHA par/impar del calendario, no por día de la semana.",
@@ -107,7 +107,7 @@
       ],
       "aplica_festivos": false,
       "aplica_fines_de_semana": true,
-      "nota_especial": "Base legal: Decreto Distrital 652 de 2025, artículos 260 a 264 (compila el Decreto 660 de 2001, modificado por el 475 de 2019). El ciclo avanza una pareja de dígitos por día de operación (1-2 → 3-4 → 5-6 → 7-8 → 9-0) y los festivos, aunque son libres, SÍ consumen turno. Exentos: taxis eléctricos o a gas natural registrados en el RDA que operen con plataforma tecnológica y estén en el SIRC. También aplica el Pico y Placa Solidario. Calendario cargado hasta el 30 de noviembre de 2026 (PDF oficiales de la SDM de octubre y noviembre): la Secretaría publica la tabla de cada mes en los primeros días del mes en movilidadbogota.gov.co/pico-y-placa.",
+      "nota_especial": "Base legal: Decreto Distrital 652 de 2025, artículos 260 a 264 (compila el Decreto 660 de 2001, modificado por el 475 de 2019). El ciclo avanza una pareja de dígitos por día de operación (1-2 → 3-4 → 5-6 → 7-8 → 9-0) y los festivos, aunque son libres, SÍ consumen turno. Exentos: taxis eléctricos o a gas natural registrados en el RDA que operen con plataforma tecnológica y estén en el SIRC. También aplica el Pico y Placa Solidario. Calendario cargado hasta el 15 de diciembre de 2026 (PDF oficiales de la SDM de octubre, noviembre y diciembre; el de diciembre solo cubre del 1 al 15 y la Secretaría anunciará después cómo opera la medida del 16 al 31): la Secretaría publica la tabla de cada mes en los primeros días del mes en movilidadbogota.gov.co/pico-y-placa.",
       "fechas_restriccion": {
         "0": [
           "2026-08-06",
@@ -128,7 +128,10 @@
           "2026-11-07",
           "2026-11-13",
           "2026-11-19",
-          "2026-11-25"
+          "2026-11-25",
+          "2026-12-01",
+          "2026-12-07",
+          "2026-12-12"
         ],
         "1": [
           "2026-08-01",
@@ -150,7 +153,9 @@
           "2026-11-09",
           "2026-11-14",
           "2026-11-20",
-          "2026-11-26"
+          "2026-11-26",
+          "2026-12-02",
+          "2026-12-14"
         ],
         "2": [
           "2026-08-01",
@@ -172,7 +177,9 @@
           "2026-11-09",
           "2026-11-14",
           "2026-11-20",
-          "2026-11-26"
+          "2026-11-26",
+          "2026-12-02",
+          "2026-12-14"
         ],
         "3": [
           "2026-08-03",
@@ -193,7 +200,10 @@
           "2026-11-04",
           "2026-11-10",
           "2026-11-21",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-12-03",
+          "2026-12-09",
+          "2026-12-15"
         ],
         "4": [
           "2026-08-03",
@@ -214,7 +224,10 @@
           "2026-11-04",
           "2026-11-10",
           "2026-11-21",
-          "2026-11-27"
+          "2026-11-27",
+          "2026-12-03",
+          "2026-12-09",
+          "2026-12-15"
         ],
         "5": [
           "2026-08-04",
@@ -237,7 +250,9 @@
           "2026-11-11",
           "2026-11-17",
           "2026-11-23",
-          "2026-11-28"
+          "2026-11-28",
+          "2026-12-04",
+          "2026-12-10"
         ],
         "6": [
           "2026-08-04",
@@ -260,7 +275,9 @@
           "2026-11-11",
           "2026-11-17",
           "2026-11-23",
-          "2026-11-28"
+          "2026-11-28",
+          "2026-12-04",
+          "2026-12-10"
         ],
         "7": [
           "2026-08-05",
@@ -282,7 +299,9 @@
           "2026-11-12",
           "2026-11-18",
           "2026-11-24",
-          "2026-11-30"
+          "2026-11-30",
+          "2026-12-05",
+          "2026-12-11"
         ],
         "8": [
           "2026-08-05",
@@ -304,7 +323,9 @@
           "2026-11-12",
           "2026-11-18",
           "2026-11-24",
-          "2026-11-30"
+          "2026-11-30",
+          "2026-12-05",
+          "2026-12-11"
         ],
         "9": [
           "2026-08-06",
@@ -325,7 +346,10 @@
           "2026-11-07",
           "2026-11-13",
           "2026-11-19",
-          "2026-11-25"
+          "2026-11-25",
+          "2026-12-01",
+          "2026-12-07",
+          "2026-12-12"
         ]
       }
     },
