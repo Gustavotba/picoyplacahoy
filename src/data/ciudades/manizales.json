@@ -10,8 +10,9 @@
   "autoridad_web": "https://manizales.gov.co",
   "autoridad_twitter": "alcaldiamzles",
   "decreto_actual": "Particulares: Decreto 0357 del 28 de octubre de 2026 (temporal, 3 al 30 de noviembre de 2026) · Taxis: Resolución 1360 del 18 de diciembre de 2025",
-  "fecha_ultima_actualizacion": "2026-11-16",
+  "fecha_ultima_actualizacion": "2026-12-31",
   "notas_generales": [
+    "Los particulares tuvieron pico y placa hasta el 30 de diciembre de 2026 (Decreto 0357, prorrogado por el Decreto 0402 del 27 de noviembre). Del 31 de diciembre al 11 de enero de 2027 circulan libres por la Feria; la Alcaldía decidirá si la medida vuelve el martes 12 de enero.",
     "PICO Y PLACA TEMPORAL PARA PARTICULARES: del 3 al 30 de noviembre de 2026 (Decreto 0357 del 28 de octubre de 2026), de lunes a viernes de 6:00 a.m. a 8:00 p.m., en toda la ciudad, mientras se ejecutan obras viales. Lunes 1 y 2, martes 3 y 4, miércoles 5 y 6, jueves 7 y 8, viernes 9 y 0. No aplica sábados, domingos ni festivos.",
     "Exentos de la medida temporal: motos, vehículos 100 % eléctricos (los híbridos sí tienen restricción), vehículos de carga, taxis, medios de comunicación, y vehículos de escombros, trasteos o mensajería, entre otros, cada uno con los requisitos del decreto. La Alcaldía no expide permisos especiales.",
     "Antes de esta medida, los particulares no tenían pico y placa permanente: la restricción anterior decayó al entregarse la obra de Los Cedros (23 de diciembre de 2024), y la medida por el sismo del 10 de agosto de 2026 rigió del 14 de agosto al 15 de septiembre de 2026.",
@@ -300,5 +301,14 @@
     ]
   },
   "vigencia_desde": "2025-12-29",
-  "vigencia_hasta": "2027-01-03"
+  "vigencia_hasta": "2027-01-03",
+  "suspension_temporal": {
+    "desde": "2026-12-31",
+    "hasta": "2027-01-11",
+    "motivo": "la temporada de fin de año y la Feria de Manizales",
+    "decreto": "anuncio de la Alcaldía del 29 de diciembre de 2026",
+    "tipos": [
+      "particulares"
+    ]
+  }
 }

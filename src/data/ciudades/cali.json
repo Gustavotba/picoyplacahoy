@@ -10,7 +10,7 @@
   "autoridad_web": "https://www.cali.gov.co/movilidad/",
   "autoridad_twitter": "AlcaldiaDeCali",
   "decreto_actual": "Decreto 4112.010.20.0814 de 2026 (segundo semestre)",
-  "fecha_ultima_actualizacion": "2026-08-02",
+  "fecha_ultima_actualizacion": "2026-12-31",
   "vigencia_desde": "2026-07-01",
   "vigencia_hasta": "2026-12-31",
   "notas_generales": [
@@ -112,5 +112,59 @@
       "Un detalle que sorprende a muchos: en el esquema vigente, cierta carga particular liviana también entra en la restricción. Si manejas camioneta o furgón de trabajo, revisa la tarjeta de transporte de carga de arriba antes de asumir que estás libre.",
       "El día de tu restricción, el MIO cubre los principales corredores de la ciudad, y para trayectos cortos Cali es una ciudad de topografía amable para la bicicleta."
     ]
+  },
+  "cambio_programado": {
+    "desde": "2027-01-01",
+    "campos": {
+      "decreto_actual": "Rotación del primer semestre de 2027 (Secretaría de Movilidad de Cali, boletín del 30 de diciembre de 2026)",
+      "vigencia_desde": "2027-01-01",
+      "vigencia_hasta": "2027-06-30",
+      "notas_generales": [
+        "Nueva rotación del 1 de enero al 30 de junio de 2027: cada pareja de dígitos se corrió un día respecto al segundo semestre de 2026 (lunes 7 y 8, martes 9 y 0, miércoles 1 y 2, jueves 3 y 4, viernes 5 y 6). El horario sigue de 6:00 a.m. a 7:00 p.m.",
+        "Semana pedagógica del 4 al 8 de enero de 2027. El 1 de enero es festivo y el 2 y 3 son fin de semana, así que el primer día con restricción es el lunes 4 de enero.",
+        "Desde el 12 de enero de 2027 se puede pagar la tasa por congestión (por día, mes o semestre) para circular en el día de restricción.",
+        "La restricción aplica en todo el perímetro urbano de Cali, y también a los vehículos que entran o salen del perímetro urbano desde y hacia el resto del país.",
+        "No aplica sábados, domingos ni días festivos oficiales.",
+        "La Alcaldía no puso el número del decreto en su boletín; la prensa lo cita como Decreto 4112.010.20.1964 de 2026.",
+        "El Decreto 4112.010.20.497 de 2021 sigue vigente, pero regula las exenciones (quién puede acreditarse como exento), no la rotación."
+      ],
+      "exenciones_generales": [
+        "Motocicletas (totalmente exentas)",
+        "Vehículos eléctricos e híbridos (combustible Eléctrico, Gasolina/Eléctrico o Diésel/Eléctrico)",
+        "Vehículos de carga con capacidad igual o superior a 5 toneladas según licencia de tránsito",
+        "Vehículos de emergencia, ambulancias registradas en RUNT y organismos de socorro",
+        "Vehículos de Defensa Civil, Bomberos voluntarios y Cruz Roja",
+        "Vehículos de servicio oficial, diplomático y consular",
+        "Vehículos acreditados que transportan personas con discapacidad o movilidad reducida",
+        "Vehículos que paguen la tasa por congestión o contaminación (Acuerdo Distrital 0563 de 2023)",
+        "Vehículos con exención reconocida antes (acreditados bajo el Decreto 4112.010.20.497 de 2021)"
+      ]
+    },
+    "vehiculos": {
+      "particulares": {
+        "rotacion": {
+          "lunes": [
+            7,
+            8
+          ],
+          "martes": [
+            9,
+            0
+          ],
+          "miercoles": [
+            1,
+            2
+          ],
+          "jueves": [
+            3,
+            4
+          ],
+          "viernes": [
+            5,
+            6
+          ]
+        }
+      }
+    }
   }
 }

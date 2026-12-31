@@ -10,10 +10,11 @@
   "autoridad_web": "https://www.villavicencio.gov.co",
   "autoridad_twitter": "AlcaldiaVillavo",
   "decreto_actual": "Decreto 015 de 2026",
-  "fecha_ultima_actualizacion": "2026-11-16",
+  "fecha_ultima_actualizacion": "2026-12-31",
   "vigencia_desde": "2026-01-21",
   "vigencia_hasta": "2026-12-22",
   "notas_generales": [
+    "El Decreto 015 de 2026 rigió hasta el 22 de diciembre de 2026. Desde el 23 de diciembre no hay pico y placa para particulares ni taxis, hasta que se expida el decreto de 2027.",
     "La medida para particulares aplica de lunes a viernes en dos franjas: 6:30 a 9:30 a.m. y 5:00 a 8:00 p.m., según el último dígito de la placa.",
     "Se mantiene el polígono de restricción de 2025. Los vehículos pueden circular por las vías que delimitan el polígono sin ingresar a la zona restringida.",
     "No aplica en días festivos oficiales de Colombia.",
@@ -204,5 +205,10 @@
       "Los taxis tienen su propia medida: un dígito por día, todos los días, con un calendario que avanza por fechas según la tabla oficial del decreto. Algunos medios nacionales publican el dígito corrido en uno; esta página usa la tabla del decreto.",
       "Si tu viaje sigue hacia Bogotá, recuerda que allá rige un esquema completamente distinto (por fecha par o impar): revisa la página de Bogotá antes de subir."
     ]
+  },
+  "periodo_por_confirmar": {
+    "desde": "2026-12-23",
+    "hasta": "2027-01-31",
+    "motivo": "Villavicencio suspendió el pico y placa de particulares y taxis desde el 23 de diciembre de 2026, hasta que salga el decreto de 2027 (la Secretaría de Movilidad lo espera para finales de enero). Verifica con la Secretaría de Movilidad antes de salir."
   }
 }

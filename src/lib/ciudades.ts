@@ -1,4 +1,5 @@
 import type { Ciudad, TipoVehiculo } from './tipos';
+import { ciudadEnFecha, hoyColombiaISO } from './versiones';
 
 // Importar todas las ciudades
 import medellin from '../data/ciudades/medellin.json';
@@ -41,8 +42,8 @@ import malambo from '../data/ciudades/malambo.json';
 import soledad from '../data/ciudades/soledad.json';
 import turbaco from '../data/ciudades/turbaco.json';
 
-/** Todas las ciudades disponibles, ordenadas alfabéticamente */
-export const ciudades: Ciudad[] = ([
+/** Las ciudades tal como están en los JSON, ordenadas alfabéticamente */
+const ciudadesBase: Ciudad[] = ([
   medellin, bogota, cali, barranquilla, bucaramanga, cartagena,
   bello, envigado, itagui, sabaneta, laEstrella, caldas, copacabana, girardota, barbosa,
   cucuta, ibague, villavicencio, pasto, manizales, pereira, armenia,
@@ -50,6 +51,21 @@ export const ciudades: Ciudad[] = ([
   fusagasuga, buenaventura, ipiales, ocana, pamplona, quibdo,
   santaCruzDeLorica, malambo, soledad, turbaco,
 ] as Ciudad[]).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+
+/**
+ * Todas las ciudades, ordenadas alfabéticamente, cada una en la versión que
+ * rige HOY en Colombia: si un JSON trae `cambio_programado`, la regla nueva
+ * aparece sola el día que empieza (se resuelve en cada lectura, no al arrancar).
+ */
+export const ciudades: Ciudad[] = new Proxy(ciudadesBase, {
+  get(objetivo, prop, receptor) {
+    if (typeof prop === 'string' && /^\d+$/.test(prop)) {
+      const c = objetivo[Number(prop)];
+      return c ? ciudadEnFecha(c, hoyColombiaISO()) : c;
+    }
+    return Reflect.get(objetivo, prop, receptor);
+  },
+});
 
 /** Buscar ciudad por slug */
 export function obtenerCiudad(slug: string): Ciudad | undefined {

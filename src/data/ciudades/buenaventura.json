@@ -10,7 +10,7 @@
   "autoridad_web": "https://www.buenaventura.gov.co",
   "autoridad_twitter": "BturaDe",
   "decreto_actual": "Decreto 0248 de 2026 (particulares) y Decreto 0247 de 2026 (servicio público)",
-  "fecha_ultima_actualizacion": "2026-08-02",
+  "fecha_ultima_actualizacion": "2026-12-31",
   "vigencia_desde": "2026-07-01",
   "vigencia_hasta": "2026-12-31",
   "notas_generales": [
@@ -525,5 +525,24 @@
       "Un detalle útil para quien viaja entre el puerto y Cali: las dos ciudades han coordinado sus rotaciones en los últimos esquemas, pero cada una tiene su propio decreto. Verifica ambas páginas antes de un viaje por la vía al mar.",
       "Esta página carga el calendario oficial del decreto vigente con fechas exactas y se actualiza en cada renovación."
     ]
+  },
+  "periodo_por_confirmar": {
+    "desde": "2027-01-01",
+    "hasta": "2027-01-31",
+    "motivo": "Los decretos de pico y placa de Buenaventura vencieron el 31 de diciembre de 2026 y la Alcaldía todavía no ha publicado la rotación de 2027 (el año pasado la publicó el 8 de enero). Verifica con la Alcaldía de Buenaventura antes de salir."
+  },
+  "cambio_programado": {
+    "desde": "2027-01-01",
+    "campos": {
+      "notas_generales": [
+        "Los Decretos 0247 y 0248 de 2026 rigieron hasta el 31 de diciembre de 2026. La rotación de 2027 todavía no se ha publicado; esta página se actualiza cuando salga.",
+        "Nueva rotación vigente desde el 1 de julio de 2026 hasta el 31 de diciembre de 2026, por los decretos 0248 y 0247 del 30 de junio de 2026.",
+        "La rotación de particulares cambió por completo respecto al primer semestre y se coordinó con el calendario de Cali, para quienes se mueven entre las dos ciudades.",
+        "La restricción cubre todo el perímetro urbano: Vía Alterna Interna, Avenida Simón Bolívar, Avenida Cabal Pombo y en general todas las calles de la ciudad. No hay vías exentas.",
+        "Particulares: no aplica sábados, domingos ni festivos.",
+        "Servicio público (taxis, colectivos y camperos): SÍ aplica todos los días, incluidos sábados, domingos y festivos.",
+        "El período pedagógico fue del 1 al 5 de julio de 2026; desde el 6 de julio rigen las sanciones."
+      ]
+    }
   }
 }

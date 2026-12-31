@@ -1,6 +1,7 @@
 import { format } from 'date-fns';
 import { es } from 'date-fns/locale';
 import { esFestivo } from './festivos';
+import { ciudadEnFecha } from './versiones';
 import type { Ciudad, TipoVehiculo, DiaSemana, ResultadoPicoPlaca, CriterioPlaca } from './tipos';
 import { esPlaceholder, esSemanalPorDia, esQuincenalPorFecha, esParImparPorFecha } from './tipos';
 
@@ -126,10 +127,12 @@ function esFinDeSemana(fecha: Date): boolean {
  * en una ciudad y fecha dada.
  */
 export function calcularPicoPlaca(
-  ciudad: Ciudad,
+  ciudadDada: Ciudad,
   tipo: TipoVehiculo,
   fecha: Date,
 ): ResultadoPicoPlaca {
+  // La regla que rige ESE día (puede ser la nueva si trae cambio programado)
+  const ciudad = ciudadEnFecha(ciudadDada, formatearISO(fecha));
   const vehiculo = ciudad.vehiculos[tipo];
 
   // Vehículo sin restricción (formato nuevo, aplica: false sin restricciones)
@@ -272,7 +275,7 @@ export function calcularPicoPlaca(
   if (ciudad.suspension_temporal) {
     const s = ciudad.suspension_temporal;
     const fechaISO = formatearISO(fecha);
-    if (fechaISO >= s.desde && fechaISO <= s.hasta) {
+    if (fechaISO >= s.desde && fechaISO <= s.hasta && (!s.tipos || s.tipos.includes(tipo))) {
       return {
         aplica: false,
         esFestivo: festivo,

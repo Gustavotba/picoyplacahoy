@@ -292,12 +292,15 @@ export interface Ciudad {
    * Suspensión temporal decretada de TODA la medida (ej. Quibdó tras el sismo
    * del 10 de agosto de 2026). Mientras la fecha esté dentro del rango, el
    * motor responde "no aplica" explicando el motivo. Fechas inclusive, en ISO.
+   * Si `tipos` falta, vale para todos los tipos de vehículo (ej. Manizales en la
+   * Feria 2027 suspendió los particulares, no los taxis).
    */
   suspension_temporal?: {
     desde: string;
     hasta: string;
     motivo: string;
     decreto: string;
+    tipos?: TipoVehiculo[];
   };
   /**
    * Días en que todavía NO sabemos si la medida rige (ej. Bogotá a fin de año:
@@ -311,6 +314,16 @@ export interface Ciudad {
     hasta: string;
     motivo: string;
     tipos?: TipoVehiculo[];
+  };
+  /**
+   * Regla nueva con fecha de inicio (ver lib/versiones.ts). Desde `desde`
+   * (inclusive, hora de Colombia) los `campos` reemplazan a los de arriba y
+   * cada tipo de `vehiculos` reemplaza solo los campos que trae.
+   */
+  cambio_programado?: {
+    desde: string;
+    campos?: Partial<Omit<Ciudad, 'cambio_programado' | 'vehiculos'>>;
+    vehiculos?: Partial<Record<TipoVehiculo, Record<string, unknown>>>;
   };
   notas_generales?: string[];
   /**
