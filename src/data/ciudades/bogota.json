@@ -10,7 +10,7 @@
   "autoridad_web": "https://www.movilidadbogota.gov.co",
   "autoridad_twitter": "MovilidadBogota",
   "decreto_actual": "Decreto Distrital 652 de 2025, artículos 226 a 237 (compila el Decreto 003 de 2023)",
-  "fecha_ultima_actualizacion": "2026-12-10",
+  "fecha_ultima_actualizacion": "2026-12-31",
   "vigencia_desde": "2023-01-17",
   "notas_generales": [
     "La restricción opera por FECHA par/impar del calendario, no por día de la semana.",
@@ -496,12 +496,13 @@
     ]
   },
   "vigencia_indefinida": true,
-  "periodo_por_confirmar": {
-    "desde": "2026-12-28",
-    "hasta": "2027-01-08",
+  "suspension_temporal": {
+    "desde": "2026-12-31",
+    "hasta": "2026-12-31",
+    "motivo": "el fin de año (la Alcaldía levantó la medida para particulares solo el 31 de diciembre; desde el lunes 4 de enero de 2027 rige normal)",
+    "decreto": "anuncio de la Alcaldía de Bogotá del 23 de diciembre de 2026",
     "tipos": [
       "particulares"
-    ],
-    "motivo": "Fin de año por confirmar: la norma dice que el pico y placa no aplica desde el día hábil siguiente al 25 de diciembre hasta el viernes antes del puente de Reyes, pero en los últimos tres años la Alcaldía recortó esa pausa con un decreto de última hora. Todavía no ha salido el de este año: verifica con la Secretaría de Movilidad antes de salir."
+    ]
   }
 }
