@@ -292,12 +292,15 @@ export interface Ciudad {
    * Suspensión temporal decretada de TODA la medida (ej. Quibdó tras el sismo
    * del 10 de agosto de 2026). Mientras la fecha esté dentro del rango, el
    * motor responde "no aplica" explicando el motivo. Fechas inclusive, en ISO.
+   * Si `tipos` falta, vale para todos los tipos de vehículo (ej. Manizales en la
+   * Feria 2027 suspendió los particulares, no los taxis).
    */
   suspension_temporal?: {
     desde: string;
     hasta: string;
     motivo: string;
     decreto: string;
+    tipos?: TipoVehiculo[];
   };
   /**
    * Días en que todavía NO sabemos si la medida rige (ej. Bogotá a fin de año:

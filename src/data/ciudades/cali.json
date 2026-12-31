@@ -9,17 +9,18 @@
   "autoridad": "Secretaría de Movilidad de Cali",
   "autoridad_web": "https://www.cali.gov.co/movilidad/",
   "autoridad_twitter": "AlcaldiaDeCali",
-  "decreto_actual": "Decreto 4112.010.20.0814 de 2026 (segundo semestre)",
-  "fecha_ultima_actualizacion": "2026-08-02",
-  "vigencia_desde": "2026-07-01",
-  "vigencia_hasta": "2026-12-31",
+  "decreto_actual": "Rotación del primer semestre de 2027 (Secretaría de Movilidad de Cali, boletín del 30 de diciembre de 2026)",
+  "fecha_ultima_actualizacion": "2026-12-31",
+  "vigencia_desde": "2027-01-01",
+  "vigencia_hasta": "2027-06-30",
   "notas_generales": [
-    "Nueva rotación vigente desde el 1 de julio de 2026: cada pareja de dígitos se corrió un día hacia adelante respecto al primer semestre.",
+    "Nueva rotación del 1 de enero al 30 de junio de 2027: cada pareja de dígitos se corrió un día respecto al segundo semestre de 2026 (lunes 7 y 8, martes 9 y 0, miércoles 1 y 2, jueves 3 y 4, viernes 5 y 6). El horario sigue de 6:00 a.m. a 7:00 p.m.",
+    "Semana pedagógica del 4 al 8 de enero de 2027. El 1 de enero es festivo y el 2 y 3 son fin de semana, así que el primer día con restricción es el lunes 4 de enero.",
+    "Desde el 12 de enero de 2027 se puede pagar la tasa por congestión (por día, mes o semestre) para circular en el día de restricción.",
     "La restricción aplica en todo el perímetro urbano de Cali, y también a los vehículos que entran o salen del perímetro urbano desde y hacia el resto del país.",
     "No aplica sábados, domingos ni días festivos oficiales.",
-    "Deroga el Decreto 4112.010.20.1065 del 22 de diciembre de 2025, que rigió el primer semestre.",
-    "El Decreto 4112.010.20.497 de 2021 sigue vigente, pero regula las exenciones (quién puede acreditarse como exento), no la rotación.",
-    "El período pedagógico fue del 1 al 3 de julio de 2026; las sanciones ya están vigentes."
+    "La Alcaldía no puso el número del decreto en su boletín; la prensa lo cita como Decreto 4112.010.20.1964 de 2026.",
+    "El Decreto 4112.010.20.497 de 2021 sigue vigente, pero regula las exenciones (quién puede acreditarse como exento), no la rotación."
   ],
   "exenciones_generales": [
     "Motocicletas (totalmente exentas)",
@@ -30,7 +31,7 @@
     "Vehículos de servicio oficial, diplomático y consular",
     "Vehículos acreditados que transportan personas con discapacidad o movilidad reducida",
     "Vehículos que paguen la tasa por congestión o contaminación (Acuerdo Distrital 0563 de 2023)",
-    "Vehículos ya acreditados bajo el Decreto 4112.010.20.497 de 2021"
+    "Vehículos con exención reconocida antes (acreditados bajo el Decreto 4112.010.20.497 de 2021)"
   ],
   "vias_exentas": [],
   "sanciones": {
@@ -60,24 +61,24 @@
       "aplica_fines_de_semana": false,
       "rotacion": {
         "lunes": [
+          7,
+          8
+        ],
+        "martes": [
           9,
           0
         ],
-        "martes": [
+        "miercoles": [
           1,
           2
         ],
-        "miercoles": [
+        "jueves": [
           3,
           4
         ],
-        "jueves": [
+        "viernes": [
           5,
           6
-        ],
-        "viernes": [
-          7,
-          8
         ]
       },
       "aplican_vias_exentas": false

@@ -63,6 +63,20 @@ export function fechaLegible(iso: string, corta = false): string {
   return format(fecha, corta ? 'EEE d MMM' : "d 'de' MMMM 'de' yyyy", { locale: es });
 }
 
+/**
+ * ¿Se acepta este ?fecha=? Solo AAAA-MM-DD válido y entre 7 días antes y 31
+ * días después de hoy. Fuera de ese rango la página manda a la versión sin
+ * fecha: deja el espacio de direcciones finito para los robots.
+ */
+export function fechaPermitida(fecha: string | null, hoy: Date): fecha is string {
+  if (!fecha || !/^\d{4}-\d{2}-\d{2}$/.test(fecha)) return false;
+  const f = new Date(fecha + 'T12:00:00');
+  if (Number.isNaN(f.getTime()) || formatearISO(f) !== fecha) return false;
+  const base = new Date(formatearISO(hoy) + 'T12:00:00');
+  const dias = Math.round((f.getTime() - base.getTime()) / 86_400_000);
+  return dias >= -7 && dias <= 31;
+}
+
 /** Formatea una fecha como ISO: "2026-04-12" */
 export function formatearISO(fecha: Date): string {
   return format(fecha, 'yyyy-MM-dd');
@@ -258,7 +272,7 @@ export function calcularPicoPlaca(
   if (ciudad.suspension_temporal) {
     const s = ciudad.suspension_temporal;
     const fechaISO = formatearISO(fecha);
-    if (fechaISO >= s.desde && fechaISO <= s.hasta) {
+    if (fechaISO >= s.desde && fechaISO <= s.hasta && (!s.tipos || s.tipos.includes(tipo))) {
       return {
         aplica: false,
         esFestivo: festivo,

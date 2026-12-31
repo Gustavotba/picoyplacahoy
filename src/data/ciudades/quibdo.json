@@ -9,7 +9,7 @@
   "autoridad": "Secretaría de Movilidad de Quibdó",
   "autoridad_web": "https://www.quibdo-choco.gov.co",
   "decreto_actual": "Decreto 0245 del 2 de julio de 2026 (segundo semestre)",
-  "fecha_ultima_actualizacion": "2026-08-19",
+  "fecha_ultima_actualizacion": "2026-12-31",
   "vigencia_desde": "2026-07-06",
   "vigencia_hasta": "2026-12-31",
   "suspension_temporal": {
@@ -19,6 +19,7 @@
     "decreto": "Decreto 0299 del 18 de agosto de 2026"
   },
   "notas_generales": [
+    "El Decreto 0245 de 2026 rigió hasta el 31 de diciembre de 2026. El de 2027 todavía no se ha publicado; esta página se actualiza cuando salga.",
     "SUSPENSIÓN TEMPORAL: por la emergencia del sismo del 10 de agosto de 2026, el Decreto 0299 del 18 de agosto suspendió la rotación del 19 al 28 de agosto de 2026, ambas fechas incluidas. En esos días se puede circular. La rotación se retoma el 29 de agosto (en la práctica, el lunes 31, porque el 29 y 30 son fin de semana).",
     "La medida aplica de lunes a viernes, de 7:00 a.m. a 8:00 p.m., en el centro de Quibdó: de la calle 20 a la calle 31 y de la carrera 1ª a la carrera 10ª (Decreto 0245 de 2026, con mapa en el PDF oficial).",
     "Los dígitos de la rotación son los que NO pueden circular (verificado en el texto del decreto: es una \"medida restrictiva de circulación\").",
@@ -164,5 +165,10 @@
       "Una costumbre local que conviene conocer: la alcaldía quibdoseña renueva su decreto cada semestre, así que las tablas cambian con más frecuencia que en otras capitales. Esta página se actualiza con cada renovación verificada — y también refleja las suspensiones temporales cuando la ciudad las decreta.",
       "Los vehículos matriculados recientemente en Quibdó gozan de una exención especial que el decreto define con fechas precisas: si acabas de matricular o trasladar tu vehículo, revisa las notas de esta página."
     ]
+  },
+  "periodo_por_confirmar": {
+    "desde": "2027-01-01",
+    "hasta": "2027-01-31",
+    "motivo": "El Decreto 0245 de 2026 rigió hasta el 31 de diciembre de 2026 y la Alcaldía de Quibdó todavía no ha publicado el de 2027. Verifica con la Alcaldía antes de salir."
   }
 }

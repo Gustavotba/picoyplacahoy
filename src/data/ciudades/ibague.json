@@ -9,17 +9,17 @@
   "autoridad": "Secretaría de Movilidad de Ibagué",
   "autoridad_web": "https://www.ibague.gov.co",
   "autoridad_twitter": "alcaldiaibague",
-  "decreto_actual": "Decreto 0768 del 26 de diciembre de 2025",
-  "fecha_ultima_actualizacion": "2026-08-02",
-  "vigencia_desde": "2026-07-01",
-  "vigencia_hasta": "2026-12-31",
+  "decreto_actual": "Rotación del primer semestre de 2027 anunciada por la Secretaría de Movilidad de Ibagué (decreto por publicar)",
+  "fecha_ultima_actualizacion": "2026-12-31",
+  "vigencia_desde": "2027-01-01",
+  "vigencia_hasta": "2027-06-30",
   "notas_generales": [
-    "Nueva rotación vigente desde el 1 de julio de 2026: cada pareja de dígitos se corrió un día hacia adelante respecto al primer semestre.",
-    "El Decreto 0768 regula todo el año 2026 y contiene las dos rotaciones semestrales. Lo que cambió el 1 de julio fue la rotación, no el decreto.",
+    "Nueva rotación del 4 de enero al 30 de junio de 2027: cada pareja de dígitos se corrió un día respecto al segundo semestre de 2026 (lunes 4 y 5, martes 6 y 7, miércoles 8 y 9, jueves 0 y 1, viernes 2 y 3). Solo cambian los dígitos; el horario y la hora valle siguen igual.",
+    "La Secretaría de Movilidad anunció la rotación de 2027 el 23 de diciembre de 2026; el decreto todavía no aparece publicado en la web de la Alcaldía. El Decreto 0768 de 2025 rigió todo 2026.",
     "La medida aplica de lunes a viernes según el último dígito de la placa, en jornada continua de 6:00 a.m. a 9:00 p.m.",
     "Hora valle: los vehículos matriculados en el organismo de tránsito de Ibagué pueden circular libremente de 9:00 a 11:00 a.m. y de 3:00 a 5:00 p.m., aunque su placa tenga restricción.",
     "El pico y placa de Ibagué es sectorizado: cubre el perímetro definido por el decreto, no toda la ciudad.",
-    "El período pedagógico fue del 1 al 7 de julio de 2026; desde el 8 de julio rigen las sanciones.",
+    "Semana pedagógica del 4 al 8 de enero de 2027, sin multas. Del 1 al 3 de enero no hay restricción (festivo y fin de semana).",
     "No aplica sábados, domingos ni días festivos oficiales de Colombia (los taxis son la excepción: a ellos sí les aplica todos los días)."
   ],
   "exenciones_generales": [
@@ -68,24 +68,24 @@
       "aplica_fines_de_semana": false,
       "rotacion": {
         "lunes": [
+          4,
+          5
+        ],
+        "martes": [
           6,
           7
         ],
-        "martes": [
+        "miercoles": [
           8,
           9
         ],
-        "miercoles": [
+        "jueves": [
           0,
           1
         ],
-        "jueves": [
+        "viernes": [
           2,
           3
-        ],
-        "viernes": [
-          4,
-          5
         ]
       }
     },
