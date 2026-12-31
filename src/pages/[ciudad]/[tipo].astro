@@ -25,6 +25,7 @@ import {
   CRITERIO_LEGIBLE,
   placaDestacada,
   fechaLegible,
+  fechaPermitida,
 } from '../../lib/calcular';
 import {
   ETIQUETAS_VEHICULO,
@@ -49,8 +50,17 @@ if (!ciudad || !tiposVehiculo.includes(tipo)) {
 }
 
 const vehiculo = ciudad.vehiculos[tipo];
-const fechaParam = Astro.url.searchParams.get('fecha');
-const hoy = fechaParam ? new Date(fechaParam + 'T12:00:00') : fechaColombia();
+// ?fecha= solo se acepta bien escrita y cerca de hoy (7 días atrás, 31 adelante).
+// Antes cada página con ?fecha= enlazaba a 29 fechas más, y cada una a otras 29:
+// los robots de los buscadores seguían esa cadena sin fin, gastaban el cupo
+// diario de Cloudflare y la página se caía en la tarde (27 y 28 dic 2026).
+const fechaCruda = Astro.url.searchParams.get('fecha');
+const hoyReal = fechaColombia();
+const fechaParam = fechaPermitida(fechaCruda, hoyReal) ? fechaCruda : null;
+if (fechaCruda !== null && !fechaParam) {
+  return Astro.redirect(`/${ciudad.slug}/${tipo}`, 302);
+}
+const hoy = fechaParam ? new Date(fechaParam + 'T12:00:00') : hoyReal;
 const esDebug = !!fechaParam;
 const resultado = calcularPicoPlaca(ciudad, tipo, hoy);
 const etiqueta = ETIQUETAS_VEHICULO[tipo];
@@ -320,11 +330,14 @@ const bloquesJsonLd = [servicioJsonLd, breadcrumb];
         <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2">
           {proximosDias.slice(0, 7).map((dia) => {
             const fechaISO = formatearISO(dia.fecha);
-            const href = dia.esHoy ? undefined : `/${ciudad.slug}/${tipo}?fecha=${fechaISO}`;
-            const Tag = dia.esHoy ? 'div' : 'a';
+            // En una fecha simulada no se enlaza a más fechas: así la cadena termina.
+            const enlazar = !dia.esHoy && !esDebug;
+            const href = enlazar ? `/${ciudad.slug}/${tipo}?fecha=${fechaISO}` : undefined;
+            const Tag = enlazar ? 'a' : 'div';
             return (
               <Tag
                 href={href}
+                rel={enlazar ? 'nofollow' : undefined}
                 class:list={[
                   'rounded-lg border-2 flex flex-col items-center py-3 px-2 min-h-[110px] justify-between',
                   dia.esHoy ? 'ring-3 ring-yellow-400 ring-offset-1' : 'hover:scale-105 hover:shadow-lg transition-all cursor-pointer',
@@ -374,9 +387,11 @@ const bloquesJsonLd = [servicioJsonLd, breadcrumb];
           <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2 mt-2">
             {proximosDias.slice(7).map((dia) => {
               const fechaISO = formatearISO(dia.fecha);
+              const Tag = esDebug ? 'div' : 'a';
               return (
-                <a
-                  href={`/${ciudad.slug}/${tipo}?fecha=${fechaISO}`}
+                <Tag
+                  href={esDebug ? undefined : `/${ciudad.slug}/${tipo}?fecha=${fechaISO}`}
+                  rel={esDebug ? undefined : 'nofollow'}
                   class:list={[
                     'rounded-lg border-2 flex flex-col items-center py-3 px-2 min-h-[110px] justify-between hover:scale-105 hover:shadow-lg transition-all',
                     dia.resultado.datosDesactualizados
@@ -410,7 +425,7 @@ const bloquesJsonLd = [servicioJsonLd, breadcrumb];
                       <span class="text-xs font-bold text-green-600 dark:text-green-400">Libre</span>
                     )}
                   </div>
-                </a>
+                </Tag>
               );
             })}
           </div>

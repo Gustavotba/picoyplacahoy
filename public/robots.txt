@@ -1,5 +1,10 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+# Fechas simuladas (?fecha=) y calendarios .ics: son para personas, no para buscadores
+Disallow: /*?fecha=
+Disallow: /*&fecha=
+Disallow: /calendario/
+Disallow: /widget/
 
 Sitemap: https://picoyplacahoy.co/sitemap.xml

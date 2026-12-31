@@ -15,7 +15,11 @@ interface Props {
   noindex?: boolean;
 }
 
-const { titulo, descripcion, urlCanonica, imagen, jsonLd, noindex = false } = Astro.props;
+const { titulo, descripcion, urlCanonica, imagen, jsonLd, noindex: noindexPedido = false } = Astro.props;
+// Una página vista con ?fecha= es una simulación: que los robots no la guarden
+// ni sigan sus enlaces (en las páginas estáticas no hay query y esto da false).
+const esFechaSimulada = !Astro.isPrerendered && Astro.url.searchParams.has('fecha');
+const noindex = noindexPedido || esFechaSimulada;
 // Canónica limpia: siempre absoluta y SIN query strings (ej. ?fecha=...)
 const urlCompleta = urlCanonica ?? canonicalDe(Astro.url.pathname);
 // Imagen para compartir, siempre como URL absoluta
@@ -37,7 +41,7 @@ const bloquesJsonLd = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <!-- SEO -->
     <title>{titulo}</title>
     <meta name="description" content={descripcion} />
-    <meta name="robots" content={noindex ? 'noindex' : 'index, follow'} />
+    <meta name="robots" content={esFechaSimulada ? 'noindex, nofollow' : noindex ? 'noindex' : 'index, follow'} />
     {!noindex && <link rel="canonical" href={urlCompleta} />}
 
     <!-- Open Graph -->
