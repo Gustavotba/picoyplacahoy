@@ -499,7 +499,7 @@
   "suspension_temporal": {
     "desde": "2026-12-31",
     "hasta": "2026-12-31",
-    "motivo": "el fin de año (la Alcaldía levantó la medida para particulares solo el 31 de diciembre; desde el lunes 4 de enero de 2027 rige normal)",
+    "motivo": "el fin de año",
     "decreto": "anuncio de la Alcaldía de Bogotá del 23 de diciembre de 2026",
     "tipos": [
       "particulares"
