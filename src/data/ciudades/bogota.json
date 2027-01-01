@@ -530,13 +530,5 @@
     "tipos": [
       "particulares"
     ]
-  },
-  "periodo_por_confirmar": {
-    "desde": "2027-01-02",
-    "hasta": "2027-01-15",
-    "tipos": [
-      "taxis"
-    ],
-    "motivo": "La Secretaría Distrital de Movilidad todavía no ha publicado el calendario de pico y placa para taxis de enero de 2027. Antes de salir, verifica los dígitos del día en movilidadbogota.gov.co."
   }
 }
