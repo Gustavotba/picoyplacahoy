@@ -10,7 +10,7 @@
   "autoridad_web": "https://www.movilidadbogota.gov.co",
   "autoridad_twitter": "MovilidadBogota",
   "decreto_actual": "Decreto Distrital 652 de 2025, artículos 226 a 237 (compila el Decreto 003 de 2023)",
-  "fecha_ultima_actualizacion": "2027-01-01",
+  "fecha_ultima_actualizacion": "2027-01-02",
   "vigencia_desde": "2023-01-17",
   "notas_generales": [
     "La restricción opera por FECHA par/impar del calendario, no por día de la semana.",
@@ -107,7 +107,7 @@
       ],
       "aplica_festivos": false,
       "aplica_fines_de_semana": true,
-      "nota_especial": "Base legal: Decreto Distrital 652 de 2025, artículos 260 a 264 (compila el Decreto 660 de 2001, modificado por el 475 de 2019). El ciclo avanza una pareja de dígitos por día de operación (1-2 → 3-4 → 5-6 → 7-8 → 9-0) y los festivos, aunque son libres, SÍ consumen turno. Exentos: taxis eléctricos o a gas natural registrados en el RDA que operen con plataforma tecnológica y estén en el SIRC. También aplica el Pico y Placa Solidario. Calendario cargado hasta el 31 de diciembre de 2026 (calendarios oficiales de la SDM de octubre, noviembre y diciembre; el del 16 al 31 de diciembre salió en bogota.gov.co el 16 de diciembre). El de enero de 2027 todavía no se ha publicado: la Secretaría publica la tabla de cada mes en los primeros días del mes en movilidadbogota.gov.co/pico-y-placa.",
+      "nota_especial": "Base legal: Decreto Distrital 652 de 2025, artículos 260 a 264 (compila el Decreto 660 de 2001, modificado por el 475 de 2019). El ciclo avanza una pareja de dígitos por día de operación (1-2 → 3-4 → 5-6 → 7-8 → 9-0) y los festivos, aunque son libres, SÍ consumen turno. Exentos: taxis eléctricos o a gas natural registrados en el RDA que operen con plataforma tecnológica y estén en el SIRC. También aplica el Pico y Placa Solidario. Calendario cargado hasta el 31 de diciembre de 2026 (calendarios oficiales de la SDM de octubre, noviembre y diciembre; el del 16 al 31 de diciembre salió en bogota.gov.co el 16 de diciembre). De enero de 2027 solo está el sábado 2 (placas 5 y 6, boletín de la Alcaldía del 2 de enero); el calendario completo del mes todavía no se ha publicado: la Secretaría publica la tabla de cada mes en los primeros días del mes en movilidadbogota.gov.co/pico-y-placa.",
       "fechas_restriccion": {
         "0": [
           "2026-08-06",
@@ -266,7 +266,8 @@
           "2026-12-10",
           "2026-12-16",
           "2026-12-22",
-          "2026-12-28"
+          "2026-12-28",
+          "2027-01-02"
         ],
         "6": [
           "2026-08-04",
@@ -294,7 +295,8 @@
           "2026-12-10",
           "2026-12-16",
           "2026-12-22",
-          "2026-12-28"
+          "2026-12-28",
+          "2027-01-02"
         ],
         "7": [
           "2026-08-05",
